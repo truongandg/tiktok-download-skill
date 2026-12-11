@@ -11,6 +11,14 @@ both; format ids starting with `download` are the stamped ones. This
 skill excludes them and never falls back to a watermarked track, so the
 saved MP4 is the clean stream TikTok itself plays, at source quality.
 
+## Use with any AI
+
+This is a plain SKILL.md skill: any AI agent that can read instructions
+and run shell commands can use it, for example Claude Code, Codex,
+Gemini CLI, Cursor or Muse. Clone the repo into your agent's skills
+folder, or just point the agent at `SKILL.md`. No agent-specific APIs,
+no accounts, no keys.
+
 ## Requirements
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) (keep it updated; extractors break often)
